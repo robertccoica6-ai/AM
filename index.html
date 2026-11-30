@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Perfil de Aymar Mamani Huayhua, alcaldesa escolar y futura abogada.">
+<meta name="robots" content="noindex, nofollow">
+<title>Aymar Mamani Huayhua · Futura abogada</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000;--ink:#f4ecd8;--muted:#a89e86;--gold:#d4af37;--gold-soft:#f0d98a;--line:rgba(212,175,55,.35);
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100%;background:var(--black);color:var(--ink);font:400 1.05rem/1.65 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background-image:linear-gradient(rgba(212,175,55,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(212,175,55,.05) 1px,transparent 1px);background-size:48px 48px}
+#net{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:clamp(1.25rem,4vw,3.5rem);display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.stage{perspective:900px}
+.frame{position:relative;padding:10px;border:1px solid var(--line);background:rgba(0,0,0,.5);transition:transform .15s ease-out;transform-style:preserve-3d}
+.frame img{display:block;width:100%;height:auto;max-width:100%}
+.frame::before,.frame::after,.ca,.cb{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--gold);pointer-events:none}
+.frame::before{top:-6px;left:-6px;border-right:0;border-bottom:0}
+.frame::after{bottom:-6px;right:-6px;border-left:0;border-top:0}
+.ca{top:-6px;right:-6px;border-left:0;border-bottom:0}
+.cb{bottom:-6px;left:-6px;border-right:0;border-top:0}
+.glow{position:absolute;inset:10px;pointer-events:none;background:radial-gradient(circle 160px at var(--gx,50%) var(--gy,50%),rgba(240,217,138,.28),transparent 70%);mix-blend-mode:screen}
+.scan{position:absolute;left:10px;right:10px;top:10px;height:2px;background:var(--gold-soft);box-shadow:0 0 18px 4px rgba(240,217,138,.65);opacity:0}
+.scan.go{animation:scan 2s ease-out 1 both}
+@keyframes scan{0%{top:10px;opacity:1}90%{opacity:1}100%{top:calc(100% - 12px);opacity:0}}
+h1{font:400 clamp(1.8rem,4.4vw,2.9rem)/1.15 "Michroma","Trebuchet MS",sans-serif;margin:0 0 1rem;color:var(--gold-soft)}
+.term{font:500 1rem/1.4 ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--gold);margin:0 0 1.25rem;min-height:1.4em}
+.term .cur{display:inline-block;width:.6ch;height:1.1em;background:var(--gold);vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+p.lead{margin:0 0 1.5rem;max-width:46ch}
+dl{margin:0 0 1.5rem;border-top:1px solid var(--line)}
+dl div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+dt{color:var(--muted)}dd{margin:0;font-weight:700;color:var(--gold-soft);text-align:right}
+button{font:inherit;cursor:pointer}
+.btn{background:transparent;color:var(--gold);border:1px solid var(--gold);padding:.6rem 1.1rem;font-weight:700;transition:background .2s,color .2s}
+.btn:hover{background:var(--gold);color:#000}
+:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px}
+.route{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.75rem}
+.route h2{font:400 1.2rem/1.3 "Michroma","Trebuchet MS",sans-serif;color:var(--gold-soft);margin:0 0 1.25rem}
+.nodes{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin:0 0 1.25rem;padding:0;list-style:none}
+.nodes::before{content:"";position:absolute;left:12.5%;right:12.5%;top:21px;height:2px;background:var(--line)}
+.nodes li{position:relative;text-align:center}
+.node{position:relative;background:var(--black);color:var(--ink);border:2px solid var(--line);width:44px;height:44px;border-radius:50%;font-weight:700;transition:border-color .2s,box-shadow .2s,color .2s}
+.node:hover{border-color:var(--gold)}
+.node[aria-pressed="true"]{border-color:var(--gold);color:var(--gold-soft);box-shadow:0 0 16px rgba(212,175,55,.6)}
+.nodes span{display:block;margin-top:.5rem;font-size:.9rem;color:var(--muted)}
+.nodes .node[aria-pressed="true"]+span{color:var(--gold-soft)}
+.panel{border:1px solid var(--line);background:rgba(0,0,0,.65);padding:1.1rem 1.25rem;min-height:5.5rem}
+.panel h3{margin:0 0 .35rem;font-size:1.05rem;color:var(--gold-soft)}
+.panel p{margin:0;max-width:70ch}
+footer{grid-column:1/-1;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:1rem}
+@media (max-width:820px){main{grid-template-columns:1fr}.nodes span{font-size:.78rem}}
+@media (prefers-reduced-motion:reduce){.scan,.glow{display:none}.frame{transition:none}.term .cur{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<main>
+  <div class="stage">
+    <div class="frame" id="frame">
+      <span class="ca"></span><span class="cb"></span>
+      <img src="assets/aymar.jpg" alt="Aymar Mamani Huayhua sonriendo con una trompeta en las manos, con uniforme escolar">
+      <span class="glow" aria-hidden="true"></span>
+      <span class="scan go" id="scan" aria-hidden="true"></span>
+    </div>
+  </div>
+  <section>
+    <h1>Aymar Mamani Huayhua</h1>
+    <p class="term" aria-live="off"><span id="typed"></span><span class="cur" aria-hidden="true"></span></p>
+    <p class="lead">Alcaldesa escolar, con buenos puntajes en el colegio y una meta clara: estudiar Derecho en San Marcos y convertirse en abogada.</p>
+    <dl>
+      <div><dt>Cargo</dt><dd>Alcaldesa escolar</dd></div>
+      <div><dt>Meta</dt><dd>Abogada · San Marcos</dd></div>
+      <div><dt>Rendimiento</dt><dd>Buenos puntajes escolares</dd></div>
+      <div><dt>Artista favorito</dt><dd>Luis Miguel</dd></div>
+    </dl>
+    <button class="btn" id="rescan" type="button">Escanear perfil</button>
+  </section>
+
+  <section class="route" aria-labelledby="rt">
+    <h2 id="rt">Su ruta hacia la abogacía</h2>
+    <ol class="nodes" id="nodes">
+      <li><button class="node" type="button" aria-pressed="true" data-i="0" aria-label="Hoy">1</button><span>Hoy</span></li>
+      <li><button class="node" type="button" aria-pressed="false" data-i="1" aria-label="Colegio">2</button><span>Colegio</span></li>
+      <li><button class="node" type="button" aria-pressed="false" data-i="2" aria-label="San Marcos">3</button><span>San Marcos</span></li>
+      <li><button class="node" type="button" aria-pressed="false" data-i="3" aria-label="Abogada">4</button><span>Abogada</span></li>
+    </ol>
+    <div class="panel" role="status" aria-live="polite"><h3 id="ph"></h3><p id="pp"></p></div>
+  </section>
+  <footer>Perfil de Aymar Mamani Huayhua · Toca los círculos para ver cada etapa.</footer>
+</main>
+
+<script>
+(function(){
+var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* Texto que se escribe solo */
+var roles=["Alcaldesa escolar","Futura abogada","Meta: Universidad de San Marcos","Fan de Luis Miguel"];
+var t=document.getElementById("typed");
+if(reduce){t.textContent="> "+roles[0]+" · "+roles[1];}
+else{
+  var ri=0,ci=0,del=false;
+  (function tick(){
+    var w=roles[ri];
+    t.textContent="> "+w.slice(0,ci);
+    if(!del&&ci<w.length){ci++;setTimeout(tick,70);}
+    else if(!del){del=true;setTimeout(tick,1400);}
+    else if(ci>0){ci--;setTimeout(tick,35);}
+    else{del=false;ri=(ri+1)%roles.length;setTimeout(tick,250);}
+  })();
+}
+
+/* Inclinación 3D y brillo que sigue el puntero */
+var fr=document.getElementById("frame");
+if(!reduce){
+  fr.addEventListener("pointermove",function(e){
+    var r=fr.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+    fr.style.transform="rotateY("+((px-.5)*12)+"deg) rotateX("+((.5-py)*12)+"deg)";
+    fr.style.setProperty("--gx",(px*100)+"%");fr.style.setProperty("--gy",(py*100)+"%");
+  });
+  fr.addEventListener("pointerleave",function(){fr.style.transform="";});
+}
+
+/* Botón de escaneo */
+var sc=document.getElementById("scan");
+document.getElementById("rescan").addEventListener("click",function(){
+  sc.classList.remove("go");void sc.offsetWidth;sc.classList.add("go");
+});
+
+/* Ruta interactiva */
+var data=[
+ ["Hoy · Alcaldesa escolar","Representa a sus compañeros y lidera con iniciativa dentro del colegio."],
+ ["Colegio · Buenos puntajes","Mantiene buenos puntajes escolares con constancia y disciplina."],
+ ["Meta · San Marcos","Aspira a ingresar a la Universidad Nacional Mayor de San Marcos para estudiar Derecho."],
+ ["Futuro · Abogada","Su objetivo final: ejercer como abogada y servir a su comunidad."]
+];
+var btns=document.querySelectorAll(".node"),ph=document.getElementById("ph"),pp=document.getElementById("pp");
+function show(i){
+  btns.forEach(function(b,k){b.setAttribute("aria-pressed",k===i?"true":"false");});
+  ph.textContent=data[i][0];pp.textContent=data[i][1];
+}
+btns.forEach(function(b){b.addEventListener("click",function(){show(+b.dataset.i);});});
+show(0);
+
+/* Red de puntos dorados */
+var c=document.getElementById("net"),x=c.getContext("2d"),W,H,pts=[],mx=-999,my=-999;
+function size(){
+  W=c.width=innerWidth;H=c.height=innerHeight;
+  var n=Math.min(70,Math.floor(W*H/22000));
+  pts=[];for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3});
+}
+function draw(){
+  x.clearRect(0,0,W,H);
+  for(var i=0;i<pts.length;i++){
+    var p=pts[i];
+    if(!reduce){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;}
+    x.fillStyle="rgba(212,175,55,.7)";x.beginPath();x.arc(p.x,p.y,1.6,0,6.283);x.fill();
+    for(var j=i+1;j<pts.length;j++){
+      var q=pts[j],d=Math.hypot(p.x-q.x,p.y-q.y);
+      if(d<120){x.strokeStyle="rgba(212,175,55,"+(.22*(1-d/120))+")";x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke();}
+    }
+    var dm=Math.hypot(p.x-mx,p.y-my);
+    if(dm<170){x.strokeStyle="rgba(240,217,138,"+(.6*(1-dm/170))+")";x.beginPath();x.moveTo(p.x,p.y);x.lineTo(mx,my);x.stroke();}
+  }
+  if(!reduce)requestAnimationFrame(draw);
+}
+addEventListener("pointermove",function(e){mx=e.clientX;my=e.clientY;});
+addEventListener("resize",function(){size();if(reduce)draw();});
+size();draw();
+})();
+</script>
+</body>
+</html>
